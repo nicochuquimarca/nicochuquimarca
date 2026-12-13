@@ -30,7 +30,7 @@ Hello, I’m a Predoctoral Research Fellow at the Inter-American Development Ban
 
 I hold an M.Sc. in Economics from Queen Mary University of London, and an M.A. and a B.A. in Economics from Universidad San Francisco de Quito.
 
-Before joining the bank, I worked as an external research consultant for the IDB’s Ecuador country office and as a financial analyst in the Finance Department at Universidad San Francisco de Quito.
+Before joining the bank, I worked as an external research consultant for the IDB’s Ecuador country office and as an analyst in the Finance Department at Universidad San Francisco de Quito.
 
 You can find my CV [here]({{ '/assets/pdf/cv.pdf' | relative_url }}).
 
