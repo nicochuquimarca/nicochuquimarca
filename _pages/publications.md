@@ -20,6 +20,6 @@ nav_order: 2
 
 <div class="publications">
 
-{% bibliography --query @*[key=chuquimarcaarguello2025bunching || key=zanoni2023dealing] %}
+{% bibliography --query @*[key=chuquimarcaarguello2025bunching || key=zanoni2023dealing || key=avila2023causal] %}
 
 </div>
